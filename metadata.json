@@ -1,0 +1,6 @@
+{
+  "name": "Alvorada Jardins",
+  "description": "Apartamentos contemporâneos de 2 e 3 suítes com terraço gourmet, lazer elevado e localização privilegiada. Cadastre seu interesse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
